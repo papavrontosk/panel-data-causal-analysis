@@ -154,31 +154,30 @@ A long-difference specification compares only the first and last observations wi
 
 ```
 .
+├── assets/
+│   └── workflow.md
+│
 ├── data/
-│   ├── raw/
-│   └── processed/
+│   ├── algo_rollout.csv
+│   ├── descriptions.txt
+│   ├── store_info.csv
+│   └── store_month_metrics.csv
+│
+├── docs/
+│   ├── data_dictionary.md
+│   └── methodology.md
 │
 ├── notebooks/
-│   └── analysis.ipynb
+│   └── retail_ai_causal_analysis.ipynb
+│
+├── report/
+│   └── analysis_report.html
 │
 ├── src/
-│   ├── data_preparation.py
-│   ├── analysis_sample.py
-│   ├── visualization.py
-│   ├── fe_models.py
-│   ├── fd_models.py
-│   ├── reduced_T.py
-│   ├── reduced_N.py
-│   ├── long_difference.py
-│   ├── comparison_table.py
-│   └── utils.py
-│
-├── outputs/
-│   ├── figures/
-│   ├── tables/
-│   └── report/
+│   └── panel_analysis.py
 │
 ├── README.md
+├── LICENSE
 ├── requirements.txt
 └── .gitignore
 ```
